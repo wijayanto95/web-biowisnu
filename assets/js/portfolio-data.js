@@ -30,15 +30,15 @@ window.PORTFOLIO_DATA = {
     infoCards: [
       { id: 'INF-01', icon: 'user', label: 'Name', value: 'Wisnu WS' },
       { id: 'INF-02', icon: 'aperture', label: 'Dual Focus', value: 'Computer Vision & Photo' },
-      { id: 'INF-03', icon: 'mail', label: 'Email', value: 'wisnu.ws@visionlens.dev' },
+      { id: 'INF-03', icon: 'mail', label: 'Email', value: 'wijayanto.wsn@gmail.com' },
       { id: 'INF-04', icon: 'mapPin', label: 'Location', value: 'Indonesia' },
       { id: 'INF-05', icon: 'globe', label: 'Availability', value: 'Open to Work' },
       { id: 'INF-06', icon: 'send', label: 'Collaborations', value: 'CV Projects & Shoots' }
     ],
     contact: {
-      email: 'wisnu.ws@visionlens.dev',
-      whatsappNumber: '6281234567890',
-      whatsappDisplay: '+62 812-3456-7890',
+      email: 'wijayanto.wsn@gmail.com',
+      whatsappNumber: '6289674120606',
+      whatsappDisplay: '+62 896-7412-0606',
       location: 'Indonesia (Remote & On-Site)',
       resumeUrl: '#portfolio'
     },
@@ -46,7 +46,7 @@ window.PORTFOLIO_DATA = {
       { id: 'SOC-01', name: 'GitHub', icon: 'github', url: 'https://github.com/' },
       { id: 'SOC-02', name: 'LinkedIn', icon: 'linkedin', url: 'https://linkedin.com/' },
       { id: 'SOC-03', name: 'Instagram', icon: 'instagram', url: 'https://instagram.com/' },
-      { id: 'SOC-04', name: 'Email', icon: 'mail', url: 'mailto:wisnu.ws@visionlens.dev' }
+      { id: 'SOC-04', name: 'Email', icon: 'mail', url: 'mailto:wijayanto.wsn@gmail.com' }
     ]
   },
 
@@ -83,14 +83,22 @@ window.PORTFOLIO_DATA = {
 
   skills: [
     { id: 'SKL-01', group: 'cv', name: 'Python', icon: 'python' },
-    { id: 'SKL-02', group: 'cv', name: 'PyTorch', icon: 'pytorch' },
-    { id: 'SKL-03', group: 'cv', name: 'OpenCV', icon: 'opencv' },
-    { id: 'SKL-04', group: 'cv', name: 'YOLOv8', icon: 'yolo' },
-    { id: 'SKL-05', group: 'cv', name: 'TensorRT', icon: 'tensorrt' },
-    { id: 'SKL-06', group: 'cv', name: 'ONNX', icon: 'onnx' },
-    { id: 'SKL-07', group: 'photo', name: 'Mirrorless 24MP', icon: 'camera' },
-    { id: 'SKL-08', group: 'photo', name: '50mm f/1.4 Prime', icon: 'aperture' },
-    { id: 'SKL-09', group: 'photo', name: 'Lightroom', icon: 'sliders' }
+    { id: 'SKL-02', group: 'cv', name: 'C++', icon: 'cpp' },
+    { id: 'SKL-03', group: 'cv', name: 'JavaScript', icon: 'javascript' },
+    { id: 'SKL-04', group: 'cv', name: 'TypeScript', icon: 'typescript' },
+    { id: 'SKL-05', group: 'cv', name: 'SQL', icon: 'sql' },
+    { id: 'SKL-06', group: 'cv', name: 'PyTorch', icon: 'pytorch' },
+    { id: 'SKL-07', group: 'cv', name: 'OpenCV', icon: 'opencv' },
+    { id: 'SKL-08', group: 'cv', name: 'YOLOv8', icon: 'yolo' },
+    { id: 'SKL-09', group: 'cv', name: 'TensorRT', icon: 'tensorrt' },
+    { id: 'SKL-10', group: 'cv', name: 'ONNX', icon: 'onnx' },
+    { id: 'SKL-11', group: 'photo', name: 'Sony Alpha', icon: 'sony' },
+    { id: 'SKL-12', group: 'photo', name: 'Canon EOS', icon: 'canon' },
+    { id: 'SKL-13', group: 'photo', name: '50mm f/1.4 Prime', icon: 'aperture' },
+    { id: 'SKL-14', group: 'photo', name: 'Lightroom', icon: 'sliders' },
+    { id: 'SKL-15', group: 'photo', name: 'Premiere Pro', icon: 'premiere' },
+    { id: 'SKL-16', group: 'photo', name: 'CapCut', icon: 'capcut' },
+    { id: 'SKL-17', group: 'photo', name: 'Canva', icon: 'canva' }
   ],
 
   portfolio: [
@@ -223,15 +231,15 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: 'GR-02',
-      badge: 'OPTICS',
-      title: 'Prime Lenses (35mm • 50mm • 85mm)',
-      detail: 'Fast f/1.4–f/1.8 glass for crisp subject separation and rich night bokeh.'
+      badge: 'CAMERAS & OPTICS',
+      title: 'Sony Alpha & Canon EOS + Prime Glass',
+      detail: 'Dual camera bodies paired with fast f/1.4–f/1.8 primes for crisp low-light and stage work.'
     },
     {
       id: 'GR-03',
-      badge: 'WORKFLOW',
-      title: 'OpenCV Calibration to Color Grade',
-      detail: 'Bridging geometric camera matrices with cinematic RAW tonal curves.'
+      badge: 'POST-PRODUCTION',
+      title: 'Lightroom • Premiere Pro • CapCut • Canva',
+      detail: 'End-to-end RAW color grading, cinematic video cuts, and clean visual storytelling.'
     }
   ]
 };

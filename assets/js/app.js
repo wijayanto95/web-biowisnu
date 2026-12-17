@@ -181,6 +181,63 @@
       '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">' +
       '<rect x="5" y="5" width="38" height="38" rx="9" fill="#001E36" stroke="#31A8FF" stroke-width="2.2"/>' +
       '<path fill="#31A8FF" d="M14.5 16h3.6v13h6.6v3H14.5V16zm13.2 4.3h3.2l.2 2c.9-1.4 2.2-2.3 3.9-2.3.5 0 .9.1 1.2.2v3.3c-.4-.1-.9-.2-1.4-.2-1.7 0-3 .9-3.5 2.4V32h-3.6V20.3z"/>' +
+      '</svg>',
+    cpp:
+      '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">' +
+      '<polygon points="24,4 42,14 42,34 24,44 6,34 6,14" fill="#00599C"/>' +
+      '<polygon points="24,4 42,14 42,34 24,24" fill="#004482" opacity="0.55"/>' +
+      '<polygon points="24,24 42,34 24,44 6,34" fill="#004482" opacity="0.8"/>' +
+      '<path d="M23.5 17.5a7.5 7.5 0 1 0 0 13" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>' +
+      '<path d="M29 24h5M31.5 21.5v5M36.5 24h5M39 21.5v5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>' +
+      '</svg>',
+    javascript:
+      '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">' +
+      '<rect x="5" y="5" width="38" height="38" rx="6" fill="#F7DF1E"/>' +
+      '<path fill="#000000" d="M24.2 35.8c0 3.7-2.2 5.4-5.4 5.4-2.9 0-4.6-1.5-5.4-3.3l2.9-1.8c.6 1 1.1 1.8 2.3 1.8 1.2 0 1.9-.5 1.9-2.3V23.2h3.7v12.6zm10.6 5.4c-3.4 0-5.6-1.6-6.7-3.8l2.9-1.7c.8 1.3 1.8 2.2 3.6 2.2 1.5 0 2.5-.8 2.5-1.8 0-1.3-1-1.7-2.7-2.5l-.9-.4c-2.7-1.1-4.4-2.6-4.4-5.6 0-2.8 2.1-4.9 5.4-4.9 2.4 0 4.1.8 5.3 3l-2.9 1.8c-.6-1.1-1.3-1.6-2.4-1.6-1.1 0-1.8.7-1.8 1.6 0 1.1.7 1.6 2.3 2.3l.9.4c3.1 1.3 4.9 2.7 4.9 5.8 0 3.3-2.6 5.2-6 5.2z"/>' +
+      '</svg>',
+    typescript:
+      '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">' +
+      '<rect x="5" y="5" width="38" height="38" rx="6" fill="#3178C6"/>' +
+      '<path fill="#FFFFFF" d="M12.5 23.2h12.2v3h-4.3v12.3h-3.6V26.2h-4.3v-3zm21.8 15.6c-3.1 0-5.2-1.4-6.2-3.4l2.7-1.6c.7 1.2 1.7 2 3.3 2 1.4 0 2.3-.7 2.3-1.6 0-1.1-.9-1.5-2.5-2.2l-.9-.4c-2.5-1-4.1-2.4-4.1-5.1 0-2.5 2-4.4 5-4.4 2.2 0 3.7.7 4.8 2.7l-2.6 1.7c-.6-1-1.2-1.4-2.2-1.4-1 0-1.6.6-1.6 1.4 0 1 .6 1.4 2.1 2.1l.9.4c2.9 1.2 4.5 2.5 4.5 5.3 0 3-2.4 4.9-5.6 4.9z"/>' +
+      '</svg>',
+    sql:
+      '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">' +
+      '<ellipse cx="24" cy="12.5" rx="14" ry="5.5" fill="#0EA5E9" stroke="#7DD3FC" stroke-width="1.6"/>' +
+      '<path d="M10 12.5v21c0 3 6.3 5.5 14 5.5s14-2.5 14-5.5v-21" fill="#0369A1" stroke="#38BDF8" stroke-width="1.6"/>' +
+      '<path d="M10 20c0 3 6.3 5.5 14 5.5s14-2.5 14-5.5" fill="none" stroke="#7DD3FC" stroke-width="1.5"/>' +
+      '<path d="M10 27.5c0 3 6.3 5.5 14 5.5s14-2.5 14-5.5" fill="none" stroke="#7DD3FC" stroke-width="1.5"/>' +
+      '<text x="24" y="34.5" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="8.5" font-weight="700">SQL</text>' +
+      '</svg>',
+    sony:
+      '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">' +
+      '<rect x="5" y="10" width="38" height="28" rx="6" fill="#18181B" stroke="#71717A" stroke-width="1.8"/>' +
+      '<circle cx="24" cy="25" r="7.5" fill="#09090B" stroke="#FF7A00" stroke-width="2.2"/>' +
+      '<circle cx="24" cy="25" r="4" fill="#38BDF8" fill-opacity="0.35" stroke="#7DD3FC" stroke-width="1.2"/>' +
+      '<text x="24" y="16.2" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="6.4" font-weight="800" letter-spacing="1.2">SONY</text>' +
+      '</svg>',
+    canon:
+      '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">' +
+      '<rect x="5" y="10" width="38" height="28" rx="6" fill="#18181B" stroke="#71717A" stroke-width="1.8"/>' +
+      '<circle cx="24" cy="25" r="7.5" fill="#09090B" stroke="#DC2626" stroke-width="2.4"/>' +
+      '<circle cx="24" cy="25" r="4" fill="#1E293B" stroke="#E4E4E7" stroke-width="1.2"/>' +
+      '<text x="24" y="16.2" text-anchor="middle" fill="#EF4444" font-family="sans-serif" font-size="6.6" font-weight="800" letter-spacing="0.7">Canon</text>' +
+      '</svg>',
+    premiere:
+      '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">' +
+      '<rect x="5" y="5" width="38" height="38" rx="9" fill="#00005B" stroke="#9999FF" stroke-width="2.2"/>' +
+      '<path fill="#9999FF" d="M14.5 16h5.4c3.6 0 5.8 1.9 5.8 5.2 0 3.4-2.3 5.4-6 5.4h-1.8V32h-3.4V16zm3.4 7.7h1.7c1.8 0 2.7-.9 2.7-2.4s-.9-2.4-2.7-2.4h-1.7v4.8zm9.4-3.4h3l.2 2c.8-1.4 2-2.3 3.7-2.3.5 0 .9.1 1.2.2v3.2c-.4-.1-.9-.2-1.4-.2-1.6 0-2.8.9-3.3 2.4V32h-3.4V20.3z"/>' +
+      '</svg>',
+    capcut:
+      '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">' +
+      '<rect x="5" y="5" width="38" height="38" rx="9" fill="#111114" stroke="#E4E4E7" stroke-width="2"/>' +
+      '<path d="M13 18.5l22 11M35 18.5l-22 11" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>' +
+      '<path d="M14 14.5h15a3 3 0 0 1 3 3v1M34 33.5H19a3 3 0 0 1-3-3v-1" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>' +
+      '</svg>',
+    canva:
+      '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">' +
+      '<defs><linearGradient id="canvaGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00C4CC"/><stop offset="55%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#7D2AE8"/></linearGradient></defs>' +
+      '<circle cx="24" cy="24" r="19" fill="url(#canvaGrad)"/>' +
+      '<path d="M29.8 18.6c-1.1-1.2-2.6-1.9-4.5-1.9-4.3 0-7.8 3.9-7.8 8.7 0 3.7 2.2 6.2 5.4 6.2 2.4 0 4.5-1.3 5.9-3.2" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round"/>' +
       '</svg>'
   };
 
@@ -322,12 +379,12 @@
     var groups = [
       {
         key: 'cv',
-        title: 'COMPUTER VISION & AI STACK',
+        title: 'PROGRAMMING & COMPUTER VISION STACK',
         icon: 'scan'
       },
       {
         key: 'photo',
-        title: 'PHOTOGRAPHY GEAR & EDITING',
+        title: 'CAMERA GEAR & CREATIVE EDITING',
         icon: 'camera'
       }
     ];
@@ -971,8 +1028,34 @@
   }
 
   /* --------------------------------------------------------------------------
-     CONTACT FORM VALIDATION & ANTI-FREEZE HANDLER
+     CONTACT FORM (Web3Forms API) & DYNAMIC WHATSAPP HANDLER
      -------------------------------------------------------------------------- */
+  var WEB3FORMS_ACCESS_KEY = '70446d05-82c4-4c3a-9fbc-682c5b13ab38';
+
+  function buildWhatsAppMessage() {
+    var nameEl = document.getElementById('contact-name');
+    var emailEl = document.getElementById('contact-email');
+    var topicEl = document.getElementById('contact-topic');
+    var messageEl = document.getElementById('contact-message');
+
+    var nameVal = nameEl ? String(nameEl.value || '').trim() : '';
+    var emailVal = emailEl ? String(emailEl.value || '').trim() : '';
+    var topicVal = topicEl ? String(topicEl.value || '').trim() : '';
+    var messageVal = messageEl ? String(messageEl.value || '').trim() : '';
+
+    if (!nameVal && !emailVal && !messageVal) {
+      return 'Halo Wisnu WS, saya melihat portofolio Anda dan ingin berdiskusi mengenai proyek.';
+    }
+
+    var lines = ['Halo Wisnu WS, saya ingin berdiskusi mengenai proyek berikut:'];
+    if (nameVal) lines.push('• Nama: ' + nameVal);
+    if (emailVal) lines.push('• Email: ' + emailVal);
+    if (topicVal) lines.push('• Kategori Proyek: ' + topicVal);
+    if (messageVal) lines.push('• Pesan: ' + messageVal);
+
+    return lines.join('\n');
+  }
+
   function setupContactForm() {
     var form = document.getElementById('contact-form');
     var submitBtn = document.getElementById('submit-contact-btn');
@@ -980,9 +1063,12 @@
 
     if (waBtn) {
       waBtn.addEventListener('click', function () {
-        var waNumber = (DATA.profile && DATA.profile.contact && DATA.profile.contact.whatsappNumber) || '';
-        var text = encodeURIComponent("Hi Wisnu WS, I visited your portfolio and would like to discuss a project.");
-        window.open('https://wa.me/' + waNumber + '?text=' + text, '_blank', 'noopener,noreferrer');
+        var waNumber =
+          (DATA.profile && DATA.profile.contact && DATA.profile.contact.whatsappNumber) ||
+          '6289674120606';
+        var cleanNumber = String(waNumber).replace(/[^\d]/g, '') || '6289674120606';
+        var text = encodeURIComponent(buildWhatsAppMessage());
+        window.open('https://wa.me/' + cleanNumber + '?text=' + text, '_blank', 'noopener,noreferrer');
       });
     }
 
@@ -995,53 +1081,96 @@
       var emailVal = String(document.getElementById('contact-email').value || '').trim();
       var topicVal = String(document.getElementById('contact-topic').value || '').trim();
       var messageVal = String(document.getElementById('contact-message').value || '').trim();
+      var keyInput = document.getElementById('web3forms-access-key');
+      var inputKeyVal = keyInput ? String(keyInput.value || '').trim() : '';
+      var accessKey =
+        WEB3FORMS_ACCESS_KEY !== 'YOUR_ACCESS_KEY_HERE'
+          ? WEB3FORMS_ACCESS_KEY
+          : inputKeyVal || 'YOUR_ACCESS_KEY_HERE';
 
       var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
       if (nameVal.length < 2) {
-        showToast('Please enter your name (at least 2 characters).', 'error');
+        showToast('Mohon isi nama Anda (minimal 2 karakter).', 'error');
         return;
       }
       if (!emailRegex.test(emailVal)) {
-        showToast('Please enter a valid email address.', 'error');
+        showToast('Mohon masukkan alamat email yang valid.', 'error');
         return;
       }
       if (messageVal.length < 10) {
-        showToast('Please write a brief message (at least 10 characters).', 'error');
+        showToast('Mohon tulis pesan singkat Anda (minimal 10 karakter).', 'error');
+        return;
+      }
+
+      if (!accessKey || accessKey === 'YOUR_ACCESS_KEY_HERE') {
+        showToast(
+          'Access Key Web3Forms belum diisi (masih YOUR_ACCESS_KEY_HERE). Silakan isi key dari web3forms.com atau gunakan Chat via WhatsApp.',
+          'error'
+        );
         return;
       }
 
       submitBtn.disabled = true;
+      submitBtn.classList.add('is-loading');
       var labelSpan = submitBtn.querySelector('span');
-      var originalLabel = labelSpan ? labelSpan.textContent : 'SEND MESSAGE';
-      if (labelSpan) labelSpan.textContent = 'PREPARING...';
+      var originalLabel = labelSpan ? labelSpan.textContent : 'KIRIM PESAN';
+      if (labelSpan) labelSpan.textContent = 'MENGIRIM...';
 
-      try {
-        var targetEmail =
-          (DATA.profile && DATA.profile.contact && DATA.profile.contact.email) ||
-          'wisnu.ws@visionlens.dev';
-        var mailSubject = encodeURIComponent('[' + topicVal + '] Inquiry from ' + nameVal);
-        var mailBody = encodeURIComponent(
-          'Name: ' + nameVal + '\nEmail: ' + emailVal + '\nTopic: ' + topicVal + '\n\n' + messageVal
-        );
+      var targetEmail =
+        (DATA.profile && DATA.profile.contact && DATA.profile.contact.email) ||
+        'wijayanto.wsn@gmail.com';
 
-        showToast(
-          'Message ready! Opening your email client to send directly to Wisnu WS.',
-          'success'
-        );
-        form.reset();
+      var payload = {
+        access_key: accessKey,
+        subject: '[' + topicVal + '] Pesan Baru dari ' + nameVal,
+        from_name: 'Wisnu WS Portfolio',
+        to_email: targetEmail,
+        replyto: emailVal,
+        name: nameVal,
+        email: emailVal,
+        project_category: topicVal,
+        message: messageVal
+      };
 
-        setTimeout(function () {
-          window.location.href = 'mailto:' + targetEmail + '?subject=' + mailSubject + '&body=' + mailBody;
-        }, 450);
-      } catch (err) {
-        showToast('Unable to prepare message. Please try WhatsApp or copy email directly.', 'error');
-      } finally {
-        setTimeout(function () {
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify(payload)
+      })
+        .then(function (response) {
+          return response.json().then(function (data) {
+            return { ok: response.ok, data: data };
+          });
+        })
+        .then(function (result) {
+          if (result.ok && result.data && result.data.success) {
+            showToast(
+              'Pesan berhasil terkirim ke ' + targetEmail + '! Terima kasih telah menghubungi Wisnu WS.',
+              'success'
+            );
+            form.reset();
+          } else {
+            var errMsg =
+              (result.data && result.data.message) ||
+              'Gagal mengirim pesan via Web3Forms. Silakan coba lagi atau chat via WhatsApp.';
+            showToast(errMsg, 'error');
+          }
+        })
+        .catch(function () {
+          showToast(
+            'Koneksi terputus saat mengirim pesan. Silakan periksa internet Anda atau gunakan Chat via WhatsApp.',
+            'error'
+          );
+        })
+        .finally(function () {
           submitBtn.disabled = false;
+          submitBtn.classList.remove('is-loading');
           if (labelSpan) labelSpan.textContent = originalLabel;
-        }, 600);
-      }
+        });
     });
   }
 
